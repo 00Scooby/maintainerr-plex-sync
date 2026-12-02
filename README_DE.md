@@ -10,7 +10,7 @@
 
 > 🎉 **GENIALE NEWS:** Die grundlegende Plex-Kollektions-Sortierung aus diesem Projekt wurde offiziell **nativ in Maintainerr integriert**! Ab Maintainerr v3.11.0+ kannst du deine Kollektionen direkt in der Maintainerr-Weboberfläche sortieren, ohne ein externes Skript laufen zu lassen.
 
-**Maintainerr-to-Plex Sync** ist ein vollautomatisierter Python-Microservice, der die Lücke zwischen den Löschplänen von [Maintainerr](https://github.com/jorenn92/Maintainerr), deiner Plex-Oberfläche und deinen Kometa-Overlays schliesst.
+**Maintainerr-to-Plex Sync** ist ein vollautomatisierter Python-Microservice, der die Lücke zwischen den Löschplänen von [Maintainerr](https://github.com/Maintainerr/Maintainerr), deiner Plex-Oberfläche und deinen Kometa-Overlays schliesst.
 
 Wenn du nur die automatische Kollektionssortierung benötigst, empfehlen wir dir wärmstens, die neue **native Sortierfunktion** direkt in Maintainerr zu nutzen. Wenn du jedoch weiterhin **schicke, dynamische Kometa-Overlays** mit den verbleibenden Tagen auf deinen Postern haben möchtest, bleibt dieses Tool dein perfekter Begleiter!
 
