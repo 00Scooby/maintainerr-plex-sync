@@ -10,7 +10,7 @@
 
 > 🎉 **GREAT NEWS:** The core Plex collection sorting logic from this project has been officially **merged natively into Maintainerr**! Starting with Maintainerr v3.11.0+, you can sort your Plex collections directly from the Maintainerr Web UI without running an external script.
 
-**Maintainerr-to-Plex Sync** is a fully automated Python microservice designed to bridge the gap between [Maintainerr](https://github.com/jorenn92/Maintainerr)'s deletion schedules, your Plex UI, and your Kometa overlays.
+**Maintainerr-to-Plex Sync** is a fully automated Python microservice designed to bridge the gap between [Maintainerr](https://github.com/Maintainerr/Maintainerr)'s deletion schedules, your Plex UI, and your Kometa overlays.
 
 If you only need automatic collection sorting, we highly recommend using the new **native sorting feature** inside Maintainerr. However, if you want **beautiful, dynamic Kometa Overlays** showing the remaining days, this standalone microservice is still your ultimate companion!
 
